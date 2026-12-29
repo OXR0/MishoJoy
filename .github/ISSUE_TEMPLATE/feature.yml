@@ -1,0 +1,21 @@
+name: Suggest a feature
+description: Share a trick, interaction or improvement.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should Misho do?
+      description: Describe when it should happen and how the cat should respond.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Where would this help?
+      placeholder: "On the desktop, in Cat Room or while scrolling…"
+  - type: textarea
+    id: controls
+    attributes:
+      label: How should the user control it?
+      description: Suggest a shortcut, toggle or trigger if useful.

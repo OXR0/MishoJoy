@@ -1,0 +1,25 @@
+name: Report a bug
+description: Tell us what went wrong with Misho Joy.
+title: "[Bug] "
+body:
+  - type: input
+    id: system
+    attributes:
+      label: Misho version and Windows version
+      placeholder: "Misho Joy 3, Windows 11 x64, 125% scaling"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the selected trick, wheel mode or display setup if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+      description: Crop private details from any screenshots or recordings.
+    validations:
+      required: true
