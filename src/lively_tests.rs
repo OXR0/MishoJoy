@@ -363,7 +363,8 @@ unsafe fn dump(p:&Panel,file:&str){
  p.close();
  if CoInitializeEx(0,0)>=0 {
     let v=endpoint();let level=read_volume(v);drop_com(v);
-    if level<0 {ExitProcess(40);}
+    // Hosted Windows runners may have no audio output device.
+    if v!=0 && !(0..=100).contains(&level) {ExitProcess(40);}
  }
  ExitProcess(0)
 }
